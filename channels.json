@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-01T02:08:55Z",
+  "scraped_at": "2026-12-02T11:05:06Z",
   "total": 975,
   "channels": [
     {
@@ -2308,7 +2308,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1103.telewebion.ir/na/radioava/live/576p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1108.telewebion.ir/na/radioava/live/576p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Radio-Ava#radio",
       "working": null
     },
@@ -2572,7 +2572,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1108.telewebion.ir/na/radiojavan/live/576p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1113.telewebion.ir/na/radiojavan/live/576p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Radio-Javan-Iran#radio",
       "working": null
     },
@@ -2748,7 +2748,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1112.telewebion.ir/ek/radiovarzesh/live/576p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1110.telewebion.ir/ek/radiovarzesh/live/576p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Radio-Varzesh#radio",
       "working": null
     },
@@ -2781,7 +2781,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1106.telewebion.ir/na/radiopayam/live/576p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1104.telewebion.ir/na/radiopayam/live/576p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Radio-Payam#radio",
       "working": null
     },
@@ -3991,7 +3991,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://live.cdn.joj.sk/live/joj.m3u8?loc=GB&exp=1796097307&hash=788be2e61f44ac2fa854a5c0368bfb1991858692f5d4c2513ec52d9e915e50e9",
+      "stream_url": "https://live.cdn.joj.sk/live/joj.m3u8?loc=US&exp=1796217534&hash=e57277a571711a12a22f2fa44ab7573f77268d881b080fb9f183e053dcd13dc7",
       "page_url": "https://www.parsatv.com/name=JOJ-HD#movie",
       "working": null
     },
@@ -4002,7 +4002,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://live.cdn.joj.sk/live/plus.m3u8?loc=EG&exp=1796096909&hash=a3cedb6bd842d9aae811f033cb8d04346039b02b3370e3225d7807a91a312fc1",
+      "stream_url": "https://live.cdn.joj.sk/live/plus.m3u8?loc=CN&exp=1796213622&hash=f5676543b8e5ab0d44f957a77cdc9a8ead9c0e22231493ce885e1a252a5b6b25",
       "page_url": "https://www.parsatv.com/name=JOJ-Plus-HD#movie",
       "working": null
     },
@@ -4013,7 +4013,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://live.cdn.joj.sk/live/wau.m3u8?loc=US&exp=1796099048&hash=d30611fb39ed2846d0171b27723117e4ad8f6da1c93545ad34558169beacaeb2",
+      "stream_url": "https://live.cdn.joj.sk/live/wau.m3u8?loc=US&exp=1796217538&hash=70c0213e2a3754ae55f8a39d50af8daa33eb0dd808b18c7f749f9a3a82086195",
       "page_url": "https://www.parsatv.com/name=JOJ-Family#movie",
       "working": null
     },
@@ -6400,7 +6400,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://live.kwikmotion.com/alraimedialive/alraitv.smil/playlist.m3u8?hdnts=exp=1796090366~acl=/alraimedialive/alraitv.smil/*~hmac=6b3cc5e266c07e67c54dda2d6a6150afbf1dfb1a84ddcddbaf0926bc762631de",
+      "stream_url": "https://live.kwikmotion.com/alraimedialive/alraitv.smil/playlist.m3u8?hdnts=exp=1796208860~acl=/alraimedialive/alraitv.smil/*~hmac=05a64dfff2a672d6b70dfb8d658a3ed497b368854749d531bfde801aab1ac59e",
       "page_url": "https://www.parsatv.com/name=Alrai-TV#arabic",
       "working": null
     },
@@ -8006,7 +8006,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://dogusdyg-eurostar.lg.mncdn.com/dogusdyg_eurostar/live.m3u8?st=4M8dEfvliyyrmtAg8909kA&e=1796176971",
+      "stream_url": "https://dogusdyg-eurostar.lg.mncdn.com/dogusdyg_eurostar/live.m3u8?st=_5p4Fgm28Mp8aKKLpWptEQ&e=1796294950",
       "page_url": "https://www.parsatv.com/name=Euro-Star#turkish",
       "working": null
     },
@@ -8655,7 +8655,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://edge-de-04.maksnet.tv/cubesanewz-secure/smil:cubesanewz-secure-web.smil/playlist.m3u8",
+      "stream_url": "https://edge-rs-03.maksnet.tv/cubesanewz-secure/smil:cubesanewz-secure-web.smil/playlist.m3u8",
       "page_url": "https://www.parsatv.com/name=AnewZ-TV#turkish",
       "working": null
     },
@@ -9898,7 +9898,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1104.telewebion.ir/ek/tv1/live/720p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1106.telewebion.ir/ek/tv1/live/720p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Shabake-1#irib",
       "working": null
     },
@@ -9909,7 +9909,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1104.telewebion.ir/ek/tv2/live/720p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1109.telewebion.ir/ek/tv2/live/720p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Shabake-2#irib",
       "working": null
     },
@@ -9931,7 +9931,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1107.telewebion.ir/ek/tv4/live/576p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1109.telewebion.ir/ek/tv4/live/576p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Shabake-4#irib",
       "working": null
     },
@@ -9942,7 +9942,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1105.telewebion.ir/ek/tehran/live/720p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1102.telewebion.ir/ek/tehran/live/720p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Shabake-5#irib",
       "working": null
     },
@@ -9964,7 +9964,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1103.telewebion.ir/ek/irinn/live/720p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1112.telewebion.ir/ek/irinn/live/720p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Shabake-Khabar#irib",
       "working": null
     },
@@ -9975,7 +9975,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1107.telewebion.ir/ek/irinn2/live/720p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1102.telewebion.ir/ek/irinn2/live/720p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Shabake-Khabar-2#irib",
       "working": null
     },
@@ -9986,7 +9986,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1104.telewebion.ir/ek/mostanad/live/720p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1105.telewebion.ir/ek/mostanad/live/720p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Mostanad#irib",
       "working": null
     },
@@ -9997,7 +9997,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1111.telewebion.ir/ek/omid/live/720p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1104.telewebion.ir/ek/omid/live/720p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Omid#irib",
       "working": null
     },
@@ -10008,7 +10008,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1106.telewebion.ir/ek/pooya/live/720p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1109.telewebion.ir/ek/pooya/live/720p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Pooya#irib",
       "working": null
     },
@@ -10019,7 +10019,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1112.telewebion.ir/na/iribu/live/720p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1111.telewebion.ir/na/iribu/live/720p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Roya#irib",
       "working": null
     },
@@ -10030,7 +10030,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1107.telewebion.ir/ek/nasim/live/720p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1104.telewebion.ir/ek/nasim/live/720p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Nasim#irib",
       "working": null
     },
@@ -10041,7 +10041,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1110.telewebion.ir/ek/amouzesh/live/576p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1113.telewebion.ir/ek/amouzesh/live/576p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Amouzesh#irib",
       "working": null
     },
@@ -10052,7 +10052,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1112.telewebion.ir/ek/namayesh/live/720p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1108.telewebion.ir/ek/namayesh/live/720p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Namayesh#irib",
       "working": null
     },
@@ -10063,7 +10063,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1112.telewebion.ir/ek/kawthar/live/576p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1113.telewebion.ir/ek/kawthar/live/576p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Alkosar#irib",
       "working": null
     },
@@ -10074,7 +10074,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1110.telewebion.ir/ek/hdtest/live/720p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1105.telewebion.ir/ek/hdtest/live/720p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Tamasha#irib",
       "working": null
     },
@@ -10085,7 +10085,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1104.telewebion.ir/ek/salamat/live/576p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1107.telewebion.ir/ek/salamat/live/576p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Salamat#irib",
       "working": null
     },
@@ -10195,7 +10195,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1108.telewebion.ir/ek/ofogh/live/720p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1109.telewebion.ir/ek/ofogh/live/720p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Ofogh#irib",
       "working": null
     },
@@ -10206,7 +10206,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1110.telewebion.ir/ek/quran/live/720p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1109.telewebion.ir/ek/quran/live/720p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Quran#irib",
       "working": null
     },
@@ -10239,7 +10239,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1113.telewebion.ir/na/labbayk/live/720p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1112.telewebion.ir/na/labbayk/live/720p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Labbayk#irib",
       "working": null
     },
@@ -10338,7 +10338,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1104.telewebion.ir/ek/razavi/live/720p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1109.telewebion.ir/ek/razavi/live/720p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Imam-Reza#irib",
       "working": null
     },
@@ -10371,7 +10371,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1103.telewebion.ir/ek/abadan/live/576p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1104.telewebion.ir/ek/abadan/live/576p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Abadan#ostani",
       "working": null
     },
@@ -10382,7 +10382,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1111.telewebion.ir/ek/alborz/live/720p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1109.telewebion.ir/ek/alborz/live/720p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Alborz#ostani",
       "working": null
     },
@@ -10393,7 +10393,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1109.telewebion.ir/ek/sabalan/live/576p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1104.telewebion.ir/ek/sabalan/live/576p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Ardabil#ostani",
       "working": null
     },
@@ -10404,7 +10404,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1101.telewebion.ir/ek/khavaran/live/720p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1113.telewebion.ir/ek/khavaran/live/720p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Khorasan-Jonoobi#ostani",
       "working": null
     },
@@ -10415,7 +10415,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1108.telewebion.ir/ek/atrak/live/576p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1106.telewebion.ir/ek/atrak/live/576p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Khorasan-Shomali#ostani",
       "working": null
     },
@@ -10426,7 +10426,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1104.telewebion.ir/ek/bushehr/live/720p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1101.telewebion.ir/ek/bushehr/live/720p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Booshehr#ostani",
       "working": null
     },
@@ -10437,7 +10437,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1103.telewebion.ir/ek/jahanbin/live/720p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1113.telewebion.ir/ek/jahanbin/live/720p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Chahar-Mahal#ostani",
       "working": null
     },
@@ -10448,7 +10448,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1108.telewebion.ir/ek/esfahan/live/720p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1101.telewebion.ir/ek/esfahan/live/720p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Esfahan#ostani",
       "working": null
     },
@@ -10459,7 +10459,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1107.telewebion.ir/ek/fars/live/720p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1113.telewebion.ir/ek/fars/live/720p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Fars#ostani",
       "working": null
     },
@@ -10470,7 +10470,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1109.telewebion.ir/ek/baran/live/576p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1104.telewebion.ir/ek/baran/live/576p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Gilan#ostani",
       "working": null
     },
@@ -10481,7 +10481,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1102.telewebion.ir/ek/sabz/live/576p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1107.telewebion.ir/ek/sabz/live/576p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Golestan#ostani",
       "working": null
     },
@@ -10492,7 +10492,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1107.telewebion.ir/ek/sina/live/576p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1109.telewebion.ir/ek/sina/live/576p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Hamedan#ostani",
       "working": null
     },
@@ -10503,7 +10503,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1104.telewebion.ir/ek/khalijefars/live/720p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1113.telewebion.ir/ek/khalijefars/live/720p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Hormozgan#ostani",
       "working": null
     },
@@ -10514,7 +10514,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1101.telewebion.ir/ek/ilam/live/576p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1110.telewebion.ir/ek/ilam/live/576p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Ilam#ostani",
       "working": null
     },
@@ -10525,7 +10525,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1104.telewebion.ir/ek/kerman/live/720p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1101.telewebion.ir/ek/kerman/live/720p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Kerman#ostani",
       "working": null
     },
@@ -10536,7 +10536,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1111.telewebion.ir/ek/zagros/live/576p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1107.telewebion.ir/ek/zagros/live/576p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Kermanshah#ostani",
       "working": null
     },
@@ -10547,7 +10547,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1107.telewebion.ir/ek/khoozestan/live/576p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1108.telewebion.ir/ek/khoozestan/live/576p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Khoozestan#ostani",
       "working": null
     },
@@ -10558,7 +10558,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1106.telewebion.ir/ek/kish/live/576p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1112.telewebion.ir/ek/kish/live/576p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Kish#ostani",
       "working": null
     },
@@ -10569,7 +10569,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1101.telewebion.ir/ek/kordestan/live/720p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1107.telewebion.ir/ek/kordestan/live/720p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Kordestan#ostani",
       "working": null
     },
@@ -10580,7 +10580,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1102.telewebion.ir/ek/aflak/live/576p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1110.telewebion.ir/ek/aflak/live/576p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Lorestan#ostani",
       "working": null
     },
@@ -10591,7 +10591,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1105.telewebion.ir/ek/mahabad/live/720p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1113.telewebion.ir/ek/mahabad/live/720p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Mahabad#ostani",
       "working": null
     },
@@ -10602,7 +10602,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1108.telewebion.ir/ek/aftab/live/720p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1101.telewebion.ir/ek/aftab/live/720p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Markazi#ostani",
       "working": null
     },
@@ -10613,7 +10613,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1113.telewebion.ir/ek/khorasanrazavi/live/720p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1112.telewebion.ir/ek/khorasanrazavi/live/720p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Khorasan-Razavi#ostani",
       "working": null
     },
@@ -10624,7 +10624,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1113.telewebion.ir/ek/tabarestan/live/720p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1103.telewebion.ir/ek/tabarestan/live/720p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Mazandaran#ostani",
       "working": null
     },
@@ -10635,7 +10635,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1112.telewebion.ir/ek/qazvin/live/720p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1106.telewebion.ir/ek/qazvin/live/720p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Qazvin#ostani",
       "working": null
     },
@@ -10646,7 +10646,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1103.telewebion.ir/ek/noor/live/720p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1108.telewebion.ir/ek/noor/live/720p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Qom#ostani",
       "working": null
     },
@@ -10657,7 +10657,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1105.telewebion.ir/ek/semnan/live/720p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1101.telewebion.ir/ek/semnan/live/720p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Semnan#ostani",
       "working": null
     },
@@ -10668,7 +10668,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1113.telewebion.ir/ek/hamoon/live/720p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1112.telewebion.ir/ek/hamoon/live/720p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Sistan-Baluchestan#ostani",
       "working": null
     },
@@ -10679,7 +10679,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1108.telewebion.ir/ek/sahand/live/576p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1107.telewebion.ir/ek/sahand/live/576p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Azerbaijan-Sharghi#ostani",
       "working": null
     },
@@ -10690,7 +10690,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1101.telewebion.ir/ek/azarbayjangharbi/live/576p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1102.telewebion.ir/ek/azarbayjangharbi/live/576p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Azerbaijan-Gharbi#ostani",
       "working": null
     },
@@ -10701,7 +10701,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1105.telewebion.ir/ek/dena/live/720p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1113.telewebion.ir/ek/dena/live/720p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Kohgiluyeh#ostani",
       "working": null
     },
@@ -10712,7 +10712,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1113.telewebion.ir/ek/taban/live/720p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1108.telewebion.ir/ek/taban/live/720p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Yazd#ostani",
       "working": null
     },
@@ -10723,7 +10723,7 @@
       "subcategory": null,
       "language": "fa",
       "logo_url": null,
-      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1102.telewebion.ir/ek/eshragh/live/720p/index.m3u8",
+      "stream_url": "https://corsply-v0s4.cfberry.workers.dev/?url=https://live-aburayhan1101.telewebion.ir/ek/eshragh/live/720p/index.m3u8",
       "page_url": "https://www.parsatv.com/name=Zanjan#ostani",
       "working": null
     }
